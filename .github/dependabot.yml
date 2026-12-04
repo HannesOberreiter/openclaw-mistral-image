@@ -1,0 +1,20 @@
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      # openclaw changes the plugin API. Test it by hand before you merge.
+      openclaw:
+        patterns: ["openclaw"]
+      dev-dependencies:
+        dependency-type: development
+        exclude-patterns: ["openclaw"]
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+    groups:
+      actions:
+        patterns: ["*"]
