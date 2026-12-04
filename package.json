@@ -1,6 +1,6 @@
 {
   "name": "@hannesoberreiter/openclaw-mistral-image",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "OpenClaw image-generation provider for Mistral, through the Mistral image_generation tool",
   "keywords": [
     "image-generation",
