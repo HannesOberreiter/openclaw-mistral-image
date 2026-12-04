@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.3](https://github.com/HannesOberreiter/openclaw-mistral-image/compare/v1.0.2...v1.0.3) (2026-12-04)
+
+
+### Continuous Integration
+
+* publish the npm tarball through a relative path ([#6](https://github.com/HannesOberreiter/openclaw-mistral-image/issues/6)) ([6196499](https://github.com/HannesOberreiter/openclaw-mistral-image/commit/61964999dba5b1e1e891c3079f43116cf20aa33e))
+
 ## [1.0.2](https://github.com/HannesOberreiter/openclaw-mistral-image/compare/v1.0.1...v1.0.2) (2026-12-04)
 
 
