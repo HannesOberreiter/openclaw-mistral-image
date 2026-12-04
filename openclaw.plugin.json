@@ -1,0 +1,22 @@
+{
+  "id": "mistral-image",
+  "name": "Mistral Image Generation",
+  "description": "Image generation with the Mistral image_generation tool. Uses the API key of the mistral provider.",
+  "categories": ["media"],
+  "activation": {
+    "onStartup": false
+  },
+  "contracts": {
+    "imageGenerationProviders": ["mistral-image"]
+  },
+  "imageGenerationProviderMetadata": {
+    "mistral-image": {
+      "authProviders": ["mistral"]
+    }
+  },
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {}
+  }
+}
