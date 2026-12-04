@@ -1,0 +1,62 @@
+{
+  "name": "@hannesoberreiter/openclaw-mistral-image",
+  "version": "1.0.0",
+  "description": "OpenClaw image-generation provider for Mistral, through the Mistral image_generation tool",
+  "keywords": [
+    "image-generation",
+    "mistral",
+    "openclaw",
+    "openclaw-plugin"
+  ],
+  "license": "MIT",
+  "author": "Hannes Oberreiter",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/HannesOberreiter/openclaw-mistral-image.git"
+  },
+  "files": [
+    "dist",
+    "openclaw.plugin.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "lint": "oxlint",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "test": "vitest run",
+    "check": "pnpm format:check && pnpm lint && pnpm typecheck && pnpm test",
+    "prepack": "pnpm build"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "openclaw": "2026.12.2",
+    "oxfmt": "0.81.0",
+    "oxlint": "1.96.0",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "peerDependencies": {
+    "openclaw": ">=2026.12.2"
+  },
+  "engines": {
+    "node": ">=24.16.0 <25 || >=26.1.0"
+  },
+  "packageManager": "pnpm@12.26.0",
+  "openclaw": {
+    "extensions": [
+      "./dist/index.js"
+    ],
+    "compat": {
+      "pluginApi": ">=2026.12.2",
+      "minGatewayVersion": "2026.12.2"
+    },
+    "build": {
+      "openclawVersion": "2026.12.2",
+      "pluginSdkVersion": "2026.12.2"
+    }
+  }
+}

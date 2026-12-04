@@ -1,0 +1,10 @@
+# The plugin needs openclaw only for types and tests. Do not run
+# dependency install scripts.
+allowBuilds:
+  "@google/genai": false
+  esbuild: false
+  openclaw: false
+  protobufjs: false
+minimumReleaseAgeExclude:
+  - "@openclaw/ai@2026.12.2"
+  - openclaw@2026.12.2
