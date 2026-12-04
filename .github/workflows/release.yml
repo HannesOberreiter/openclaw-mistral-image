@@ -45,6 +45,7 @@ jobs:
           if-no-files-found: error
 
   # npm trusted publishing (OIDC). It needs no NPM_TOKEN and adds provenance.
+  # The "./" prefix stops npm from reading "package/x.tgz" as a GitHub repo.
   npm:
     needs: pack
     runs-on: ubuntu-latest
@@ -62,7 +63,7 @@ jobs:
         with:
           name: package
           path: package
-      - run: npm publish package/*.tgz --access public
+      - run: npm publish ./package/*.tgz --access public
 
   clawhub:
     needs: pack
