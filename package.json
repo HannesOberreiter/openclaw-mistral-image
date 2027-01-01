@@ -33,7 +33,7 @@
   },
   "devDependencies": {
     "@types/node": "26.6.12",
-    "openclaw": "2026.12.2",
+    "openclaw": "2026.12.23",
     "oxfmt": "0.85.0",
     "oxlint": "1.100.0",
     "typescript": "7.1.2",
